@@ -1,0 +1,2 @@
+# StudyPlanner
+Kliensoldali rendszerek homework
